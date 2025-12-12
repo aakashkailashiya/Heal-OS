@@ -3,6 +3,17 @@
 A comprehensive health optimization dashboard based on Bryan Johnson's Blueprint protocol. Track biomarkers, optimize nutrition, and implement actionable longevity strategies.
 
 ## ✨ Features
+<img width="1902" height="1078" alt="bp9" src="https://github.com/user-attachments/assets/e70a483d-e0a3-4fe7-98b7-efe7c8baf749" />
+<img width="1896" height="1079" alt="bp8" src="https://github.com/user-attachments/assets/8818e68a-8f5e-42f6-a9a8-b67daca96dce" />
+<img width="1581" height="1079" alt="bp7" src="https://github.com/user-attachments/assets/c42e37b7-bc3e-46c3-b6fe-f74a85ebaac6" />
+<img width="1569" height="1064" alt="bp6" src="https://github.com/user-attachments/assets/27b371fb-2ced-45b6-ac92-a58b426ed43f" />
+<img width="1902" height="1079" alt="bp5" src="https://github.com/user-attachments/assets/cb068d8a-759f-4022-86e3-3a026b762c63" />
+<img width="1895" height="1079" alt="bp4" src="https://github.com/user-attachments/assets/db2633e8-00d0-4526-b1c7-d44bc3ba2b03" />
+<img width="1574" height="1079" alt="bp3" src="https://github.com/user-attachments/assets/df6bb2aa-2d41-4b1b-93ef-65dd35b2aeed" />
+<img width="1915" height="1078" alt="bp2" src="https://github.com/user-attachments/assets/501d50bf-e440-423f-b443-6d0e11cc3507" />
+<img width="1578" height="1079" alt="bp1" src="https://github.com/user-attachments/assets/bb95780e-4163-4cbf-a975-d9f2b21ab663" />
+<img width="1901" height="1079" alt="bp" src="https://github.com/user-attachments/assets/9ffaa8dc-7ba3-42af-a67d-a843b73ff8d5" />
+
 
 ### 🏠 **Dashboard** (AI-Enhanced)
 - Real-time health metrics tracking
